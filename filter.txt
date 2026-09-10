@@ -158,6 +158,10 @@
 ||propellerclick.com^
 ||displayvertising.com^
 ||mgid.com^
+||gvt1.com^
+||gstatic.com^
+||ibytedtos.com^
+
 
 ! -- KHUSUS IKLAN FACEBOOK/META (TANPA MERUSAK FITUR UTAMA) --
 ||an.facebook.com^
