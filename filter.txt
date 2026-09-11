@@ -158,8 +158,6 @@
 ||propellerclick.com^
 ||displayvertising.com^
 ||mgid.com^
-||gvt1.com^
-||gstatic.com^
 ||ibytedtos.com^
 
 
