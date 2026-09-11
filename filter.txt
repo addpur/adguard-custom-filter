@@ -17,11 +17,14 @@
 /bet[0-9].*\.vip$/
 ^ok365[0-9]*\.vip$
 
-! -- DOMAIN IKLAN GAME MOBILE & REWARD --
+! -- DOMAIN IKLAN GAME & REWARD (MELOLO / PANGLE / TIKTOK ADS) --
 ||126.com^
 ||21cn.com^
 ||adcolony.com^
+||admob.com^
+||api-access.pangleglobal.com^
 ||applovin.com^
+||applvn.com^
 ||applifier.com^
 ||bidmachine.io^
 ||chartboost.com^
@@ -29,14 +32,17 @@
 ||flysleep.cn^
 ||ht6614.shop^
 ||ironsource.mobi^
+||ironsrc.com^
 ||mintegral.com^
 ||mintegral.net^
+||pagead2.googlesyndication.com^
 ||pangle.io^
 ||pangle.net^
 ||pangleads.com^
 ||pangleglobal.com^
 ||panglemarket.com^
 ||rayjump.com^
+||sf16-static.pangle.io^
 ||smaato.net^
 ||startappexchange.com^
 ||startappservice.com^
@@ -46,6 +52,14 @@
 ||volcgamedistribution.com^
 ||wfergeh.gtal.one^
 ||zztfly.com^
+
+! -- META AUDIENCE NETWORK (IKLAN INSTAGRAM/FB DI APLIKASI PIHAK KE-3) --
+||advertising-api-external.facebook.com^
+||ads.facebook.com^
+||an.facebook.com^
+||display.ugcv.facebook.com^
+||pixel.facebook.com^
+||tr.facebook.com^
 
 ! -- TRACKER & IKLAN GLOBAL --
 ||2975c.v.fwmrm.net^
@@ -153,46 +167,36 @@
 ||yelload.com^
 ||zenaps.com^
 
-! -- IKLAN SPECIFIC TIKTOK & META (TANPA MERUSAK APLIKASI) --
-||ads.tiktok.com^
-||ads-internal.tiktok.com^
-||analytics.tiktok.com^
-||an.facebook.com^
-||pixel.facebook.com^
-||ads.facebook.com^
-||tr.facebook.com^
-||advertising-api-external.facebook.com^
-||display.ugcv.facebook.com^
-
 !-------------------------------------------------------------------------------!
 !------------------ Whitelist (Aplikasi Utama & Google Play) -------------------!
 !-------------------------------------------------------------------------------!
 
-! -- META & INSTAGRAM & THREADS & WHATSAPP --
-@@||facebook.com^
+! -- META & INSTAGRAM & THREADS & WHATSAPP (FUNGSI UTAMA) --
+@@||b-graph.facebook.com^
+@@||cdninstagram.com^
+@@||connect.facebook.net^
 @@||facebook.net^
 @@||fbcdn.net^
 @@||fbsbx.com^
+@@||graph.facebook.com^
+@@||graph.instagram.com^
+@@||i.instagram.com^
 @@||instagram.com^
-@@||cdninstagram.com^
+@@||m.facebook.com^
 @@||threads.net^
 @@||whatsapp.com^
 @@||whatsapp.net^
-@@||connect.facebook.net^
-@@||graph.instagram.com^
-@@||graph.facebook.com^
-@@||b-graph.facebook.com^
-@@||i.instagram.com^
+@@||www.facebook.com^
 
 ! -- TIKTOK CORE SERVICES (FEED, VIDEO, KOMENTAR) --
-@@||tiktok.com^
 @@||byteoversea.com^
-@@||ibyteimg.com^
 @@||ibytedtos.com^
+@@||ibyteimg.com^
 @@||snssdk.com^
+@@||tiktok.com^
 
 ! -- GOOGLE PLAY STORE & SYSTEM UPDATES --
-@@||play.google.com^
 @@||android.clients.google.com^
-@@||gvt1.com^
 @@||ggpht.com^
+@@||gvt1.com^
+@@||play.google.com^
