@@ -68,15 +68,13 @@
 ||ads.huawei.com^
 ||ads.microsoft.com^
 ||ads.reddit.com^
-||ads.vk.com^
+||vk.com^
 ||adsrvr.org^
 ||advmaker.net^
 ||advmaker.ua^
 ||affiliationjs.s3.amazonaws.com^
 ||api.bugsnag.com^
 ||api.onesignal.com^
-||app.adjust.com^
-||app.appsflyer.com^
 ||app.bugsnag.com^
 ||app.usercentrics.eu^
 ||applog.csvn.com^
@@ -93,11 +91,11 @@
 ||cdn.cookielaw.org^
 ||cdn.lr-ingest.com^
 ||cdn.privacy-mgmt.com^
-||cdn.taboola.com^
+||taboola.com^
 ||click.mailchimp.com^
 ||clickadu.com^
 ||clientstream.launchdarkly.com^
-||cmp.osano.com^
+||osano.com^
 ||consent.cookiebot.com^
 ||consent.trustarc.com^
 ||consentcdn.cookiebot.com^
@@ -110,7 +108,7 @@
 ||fingerprintjs.com^
 ||fundingchoicesmessages.google.com^
 ||getsentry.com^
-||go.redirectingat.com^
+||redirectingat.com^
 ||googleads.g.doubleclick.net^
 ||greatis.com^
 ||hilltopads.com^
@@ -154,7 +152,7 @@
 ||smartclip.com^
 ||snowplowanalytics.com^
 ||tagmanager.google.com^
-||tags.crwdcntrl.net^
+||crwdcntrl.net^
 ||thetradedesk.com^
 ||tkqlhce.com^
 ||tpc.googlesyndication.com^
@@ -166,6 +164,15 @@
 ||xp.apple.com^
 ||yelload.com^
 ||zenaps.com^
+||s.youtube.com^
+||redirector.googlevidee.com^
+||log.byteoversea.com^
+||mon.byteoversea.com^
+||ads-sg.tiktok.com^
+||ads.tiktok.com^
+||ads-api.tiktok.com^
+||dai.google.com^
+||ssl.p.jwpcdn.com^
 
 !-------------------------------------------------------------------------------!
 !------------------ Whitelist (Aplikasi Utama & Google Play) -------------------!
@@ -189,7 +196,6 @@
 @@||www.facebook.com^
 
 ! -- TIKTOK CORE SERVICES (FEED, VIDEO, KOMENTAR) --
-@@||byteoversea.com^
 @@||ibytedtos.com^
 @@||ibyteimg.com^
 @@||snssdk.com^
