@@ -173,6 +173,7 @@
 ||ads-api.tiktok.com^
 ||dai.google.com^
 ||ssl.p.jwpcdn.com^
+||s.shopee.co.id^
 
 !-------------------------------------------------------------------------------!
 !------------------ Whitelist (Aplikasi Utama & Google Play) -------------------!
